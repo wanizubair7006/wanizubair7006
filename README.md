@@ -26,7 +26,7 @@
 ---
 
 <p align="center">
-  <img height="150" alt="stats" src="https://github-readme-stats.vercel.app/api?username=wanizubair7006&show_icons=true&hide_border=true&title_color=8fd6ae&icon_color=8fd6ae&text_color=dbe7e0&bg_color=0e1512&count_private=true" />
+  <img height="150" alt="stats" src="https://github-readme-stats.vercel.app/api?username=wanizubair7006&show_icons=true&include_all_commits=true&hide_border=true&title_color=8fd6ae&icon_color=8fd6ae&text_color=dbe7e0&bg_color=0e1512&count_private=true" />
   <img height="150" alt="languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wanizubair7006&layout=compact&hide_border=true&title_color=8fd6ae&text_color=dbe7e0&bg_color=0e1512" />
 </p>
 
